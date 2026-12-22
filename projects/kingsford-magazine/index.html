@@ -69,8 +69,7 @@
         </span>
       </div>
 
-      <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight mb-5"
-        style="letter-spacing:-0.02em;">
+      <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 leading-tight tracking-[-0.02em] mb-5">
         Kingsford University Magazine Management System
       </h1>
 
@@ -99,7 +98,7 @@
       </div>
 
       <div class="flex flex-wrap gap-3">
-        <a href="https://ksf.it.com/" target="_blank" rel="noopener noreferrer" class="btn-primary text-sm py-2.5 px-5">
+        <a href="https://ksf.it.com/" target="_blank" rel="noopener noreferrer" class="btn-primary leading-5">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
               d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
@@ -142,7 +141,7 @@
   <main id="project-body" class="pt-8 pb-14 bg-white">
     <div class="max-w-5xl mx-auto px-6">
       <section id="overview">
-        <h2 class="proj-heading scroll-fade" style="margin-top:1.5rem;">Project Overview</h2>
+        <h2 class="proj-heading scroll-fade !mt-6">Project Overview</h2>
 
         <div class="prose scroll-fade">
           <p class="dropcap">This project was developed as part of the <i>COMP1640 — Enterprise Web Software
@@ -209,40 +208,20 @@
           </div>
         </div>
         <div class="max-w-4xl mx-auto">
-          <div class="carousel scroll-fade" id="screenshot-carousel">
+          <div class="carousel scroll-fade">
             <div class="carousel-track-wrap">
-              <div class="carousel-track" id="carousel-track">
-                <div class="carousel-slide aspect-video" data-caption="Website homepage" data-src="../../images/p53.jpg"
-                  data-alt="Kingsford Homepage">
-                  <img src="../../images/p53.jpg" alt="Kingsford Homepage" class="w-full h-full object-cover">
+              <div class="carousel-track">
+                <div class="carousel-slide aspect-video" data-caption="Website homepage">
+                  <img src="../../images/p53.jpg" alt="Kingsford Homepage">
                 </div>
-                <div class="carousel-slide aspect-video" data-caption="Dynamic Dark Mode"
-                  data-src="../../images/p52.jpg" data-alt="Kingsford Submission">
-                  <img src="../../images/p52.jpg" alt="Kingsford Submission" class="w-full h-full object-cover">
+                <div class="carousel-slide aspect-video" data-caption="Dynamic Dark Mode">
+                  <img src="../../images/p52.jpg" alt="Kingsford Submission">
                 </div>
-                <div class="carousel-slide aspect-video" data-caption="Student Reviews" data-src="../../images/p51.jpg"
-                  data-alt="Kingsford Review">
-                  <img src="../../images/p51.jpg" alt="Kingsford Review" class="w-full h-full object-cover">
+                <div class="carousel-slide aspect-video" data-caption="Student Reviews">
+                  <img src="../../images/p51.jpg" alt="Kingsford Review">
                 </div>
               </div>
-              <button class="carousel-btn prev" id="carousel-prev" aria-label="Previous">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-                </svg>
-              </button>
-              <button class="carousel-btn next" id="carousel-next" aria-label="Next">
-                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-                </svg>
-              </button>
-              <span class="carousel-counter" id="carousel-counter">1 / 3</span>
             </div>
-            <div class="carousel-dots" id="carousel-dots">
-              <button class="carousel-dot active" data-index="0" aria-label="Screenshot 1"></button>
-              <button class="carousel-dot" data-index="1" aria-label="Screenshot 2"></button>
-              <button class="carousel-dot" data-index="2" aria-label="Screenshot 3"></button>
-            </div>
-            <p class="carousel-caption" id="carousel-caption">Website homepage</p>
           </div>
         </div>
       </section>
@@ -301,22 +280,22 @@
           <div>
             <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Frontend</p>
             <div class="flex flex-wrap gap-2">
-              <span class="tech-pill bg-orange-50 text-orange-700 border-orange-200 cursor-default">
+              <span class="tech-pill bg-orange-50 text-orange-700 border-orange-200">
                 Blade Templating
               </span>
-              <span class="tech-pill bg-sky-50 text-sky-700 border-sky-200 cursor-default">
+              <span class="tech-pill bg-sky-50 text-sky-700 border-sky-200">
                 Tailwind CSS
               </span>
-              <span class="tech-pill bg-green-50 text-green-700 border-green-200 cursor-default">
+              <span class="tech-pill bg-green-50 text-green-700 border-green-200">
                 Alpine.js
               </span>
-              <span class="tech-pill bg-slate-50 text-slate-700 border-slate-200 cursor-default">
+              <span class="tech-pill bg-slate-50 text-slate-700 border-slate-200">
                 Quill.js
               </span>
-              <span class="tech-pill bg-yellow-50 text-yellow-700 border-yellow-200 cursor-default">
+              <span class="tech-pill bg-yellow-50 text-yellow-700 border-yellow-200">
                 Charts.js
               </span>
-              <span class="tech-pill bg-purple-50 text-purple-700 border-purple-200 cursor-default">
+              <span class="tech-pill bg-purple-50 text-purple-700 border-purple-200">
                 Vite
               </span>
             </div>
@@ -324,16 +303,16 @@
           <div>
             <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Backend</p>
             <div class="flex flex-wrap gap-2">
-              <span class="tech-pill bg-red-50 text-red-700 border-red-200 cursor-default">
+              <span class="tech-pill bg-red-50 text-red-700 border-red-200">
                 Laravel
               </span>
-              <span class="tech-pill bg-pink-50 text-pink-700 border-pink-200 cursor-default">
+              <span class="tech-pill bg-pink-50 text-pink-700 border-pink-200">
                 Laravel Breeze
               </span>
-              <span class="tech-pill bg-indigo-50 text-indigo-700 border-indigo-200 cursor-default">
+              <span class="tech-pill bg-indigo-50 text-indigo-700 border-indigo-200">
                 Spatie Permissions
               </span>
-              <span class="tech-pill bg-orange-50 text-orange-700 border-orange-200 cursor-default">
+              <span class="tech-pill bg-orange-50 text-orange-700 border-orange-200">
                 MySQL
               </span>
             </div>
@@ -341,16 +320,16 @@
           <div>
             <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Infrastructure</p>
             <div class="flex flex-wrap gap-2">
-              <span class="tech-pill bg-blue-50 text-blue-700 border-blue-200 cursor-default">
+              <span class="tech-pill bg-blue-50 text-blue-700 border-blue-200">
                 Laravel Cloud
               </span>
-              <span class="tech-pill bg-amber-50 text-amber-700 border-amber-200 cursor-default">
+              <span class="tech-pill bg-amber-50 text-amber-700 border-amber-200">
                 Cloudflare R2
               </span>
-              <span class="tech-pill bg-green-50 text-green-700 border-green-200 cursor-default">
+              <span class="tech-pill bg-green-50 text-green-700 border-green-200">
                 Brevo
               </span>
-              <span class="tech-pill bg-slate-50 text-slate-700 border-slate-200 cursor-default">
+              <span class="tech-pill bg-slate-50 text-slate-700 border-slate-200">
                 Git / GitHub
               </span>
             </div>
@@ -447,7 +426,7 @@
       <div class="border-t-2 border-slate-100 my-14"></div>
       <section id="documents">
         <div class="scroll-fade mb-6">
-          <h2 class="text-2xl font-extrabold text-slate-900 mb-1" style="letter-spacing:-0.015em;">
+          <h2 class="text-2xl font-extrabold text-slate-900 mb-1 tracking-[-0.015em]">
             Project Documents
           </h2>
           <p class="text-slate-500 text-sm">Full project documentation available as PDF downloads.</p>
@@ -494,7 +473,7 @@
           </svg>
           Back to Projects
         </a>
-        <button onclick="window.scrollTo({top:0,behavior:'smooth'})"
+        <button type="button" data-scroll-top
           class="inline-flex items-center gap-2 text-slate-400 hover:text-indigo-500 transition-colors text-sm">
           Back to top
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

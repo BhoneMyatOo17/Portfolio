@@ -44,8 +44,7 @@
       </div>
 
       <h1 class="text-4xl md:text-5xl font-extrabold mb-3 leading-tight tracking-tight text-slate-900">
-        <span class="grad-text"
-          style="background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 50%, #06b6d4 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+        <span class="grad-text grad-text-violet">
           My Work
         </span>
       </h1>
@@ -54,7 +53,7 @@
         analytical work.
       </p>
 
-      <div class="flex flex-wrap gap-2 justify-center" id="filter-bar">
+      <div class="flex flex-wrap gap-2 justify-center">
         <button class="filter-pill active" data-filter="all">All</button>
         <button class="filter-pill" data-filter="project">Projects</button>
         <button class="filter-pill" data-filter="article">Articles</button>
@@ -69,105 +68,20 @@
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="work-grid">
 
-        <!-- <div class="scroll-fade work-card overflow-hidden" data-category="article">
-          <div class="w-full h-44 bg-slate-100 relative overflow-hidden flex items-center justify-center">
-            <img src="../images/p13.jpg" alt="Online Safety Measures for Teenagers in the Age of Social Media thumbnail"
-              class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div
-              class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-violet-50 to-indigo-50">
-              <svg class="w-10 h-10 text-violet-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-              </svg>
-            </div>
+        <div class="scroll-fade work-card" data-category="project">
+          <div class="work-thumb">
+            <img src="../images/explorer.png" alt="Explorer Prototype thumbnail">
           </div>
           <div class="p-6">
             <div class="flex items-start justify-between gap-3 mb-3">
-              <span class="chip bg-violet-50 text-violet-700 border border-violet-100">Article</span>
-              <span class="text-xs text-slate-400 mt-0.5">2024</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">Online Safety Measures for Teenagers in the
-              Age of Social Media</h3>
-            <p class="text-sm text-slate-500 mb-4 leading-relaxed">An academic article exploring how teenagers interact
-              with social media platforms and the most effective digital safety strategies available today.</p>
-            <div class="pt-4 border-t border-slate-100">
-              <span class="text-xs text-slate-400 italic">Coming soon</span>
-            </div>
-          </div>
-        </div> -->
-        <!-- <div class="scroll-fade work-card overflow-hidden" data-category="project">
-          <div class="w-full h-44 bg-slate-100 relative overflow-hidden flex items-center justify-center">
-            <img src="../images/p11.jpg" alt="SafeSurf thumbnail" class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div
-              class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-indigo-50 to-violet-50">
-              <svg class="w-10 h-10 text-indigo-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-              </svg>
-            </div>
-          </div>
-          <div class="p-6">
-            <div class="flex items-start justify-between gap-3 mb-3">
-              <span class="chip bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
-              <span class="text-xs text-slate-400 mt-0.5">2024 · NCC Education</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">SafeSurf</h3>
-            <p class="text-sm text-slate-500 mb-4 leading-relaxed">Social media campaign website for teenagers, covering
-              online safety measures.</p>
-            <div class="pt-4 border-t border-slate-100">
-              <span class="text-xs text-slate-400 italic">Coming soon</span>
-            </div>
-          </div>
-        </div> -->
-        <!-- <div class="scroll-fade work-card overflow-hidden" data-category="project">
-          <div class="w-full h-44 bg-slate-100 relative overflow-hidden flex items-center justify-center">
-            <img src="../images/p21.jpg" alt="The Urban Brew Café thumbnail" class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div
-              class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-indigo-50 to-violet-50">
-              <svg class="w-10 h-10 text-indigo-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-              </svg>
-            </div>
-          </div>
-          <div class="p-6">
-            <div class="flex items-start justify-between gap-3 mb-3">
-              <span class="chip bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
-              <span class="text-xs text-slate-400 mt-0.5">2024 · NCC Education</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">The Urban Brew Café</h3>
-            <p class="text-sm text-slate-500 mb-4 leading-relaxed">POS ordering and booking management web application
-              built for a Level 5 Diploma project.</p>
-            <div class="pt-4 border-t border-slate-100">
-              <span class="text-xs text-slate-400 italic">Coming soon</span>
-            </div>
-          </div>
-        </div> -->
-        <div class="scroll-fade work-card overflow-hidden" data-category="project">
-          <div class="w-full h-44 bg-slate-100 relative overflow-hidden flex items-center justify-center">
-            <img src="../images/explorer.png" alt="Explorer Prototype thumbnail" class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div
-              class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-indigo-50 to-violet-50">
-              <svg class="w-10 h-10 text-indigo-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-              </svg>
-            </div>
-          </div>
-          <div class="p-6">
-            <div class="flex items-start justify-between gap-3 mb-3">
-              <span class="chip bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
+              <span class="badge bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
               <span class="text-xs text-slate-400 mt-0.5">2025 · University of Greenwich</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">Explorer Prototype</h3>
-            <p class="text-sm text-slate-500 mb-4 leading-relaxed">A mid-fidelity children's nature exploration app
+            <h3 class="work-title">Explorer Prototype</h3>
+            <p class="work-text">A mid-fidelity children's nature exploration app
               prototype designed for HCI coursework using Axure RP 11.</p>
             <div class="pt-4 border-t border-slate-100">
-              <a href="explorer-prototype/" class="btn-ghost text-sm">
+              <a href="explorer-prototype/" class="btn-ghost">
                 View project
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
@@ -176,54 +90,37 @@
             </div>
           </div>
         </div>
-        <div class="scroll-fade work-card overflow-hidden" data-category="project">
-          <div class="w-full h-44 bg-slate-100 relative overflow-hidden flex items-center justify-center">
-            <img src="../images/p41.jpg" alt="IdeoBravo thumbnail" class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div
-              class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-indigo-50 to-violet-50">
-              <svg class="w-10 h-10 text-indigo-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-              </svg>
-            </div>
+        <div class="scroll-fade work-card" data-category="project">
+          <div class="work-thumb">
+            <img src="../images/p41.jpg" alt="IdeoBravo thumbnail">
           </div>
           <div class="p-6">
             <div class="flex items-start justify-between gap-3 mb-3">
-              <span class="chip bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
+              <span class="badge bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
               <span class="text-xs text-slate-400 mt-0.5">2025 · University of Greenwich</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">IdeoBravo</h3>
-            <p class="text-sm text-slate-500 mb-4 leading-relaxed">An integrated condominium management service
+            <h3 class="work-title">IdeoBravo</h3>
+            <p class="work-text">An integrated condominium management service
               platform. Ongoing project.</p>
             <div class="pt-4 border-t border-slate-100">
               <span class="text-xs text-slate-400 italic">Coming soon</span>
             </div>
           </div>
         </div>
-        <div class="scroll-fade work-card overflow-hidden" data-category="project">
-          <div class="w-full h-44 bg-slate-100 relative overflow-hidden flex items-center justify-center">
-            <img src="../images/p53.jpg" alt="Kingsford University Magazine thumbnail"
-              class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div
-              class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-indigo-50 to-violet-50">
-              <svg class="w-10 h-10 text-indigo-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-              </svg>
-            </div>
+        <div class="scroll-fade work-card" data-category="project">
+          <div class="work-thumb">
+            <img src="../images/p53.jpg" alt="Kingsford University Magazine thumbnail">
           </div>
           <div class="p-6">
             <div class="flex items-start justify-between gap-3 mb-3">
-              <span class="chip bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
+              <span class="badge bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
               <span class="text-xs text-slate-400 mt-0.5">2025 · University of Greenwich</span>
             </div>
-            <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">Kingsford University Magazine</h3>
-            <p class="text-sm text-slate-500 mb-4 leading-relaxed">A secure, role-based enterprise web platform built
+            <h3 class="work-title">Kingsford University Magazine</h3>
+            <p class="work-text">A secure, role-based enterprise web platform built
               with Laravel and Spatie RBAC for Enterprise Web Software Development Coursework.</p>
             <div class="pt-4 border-t border-slate-100">
-              <a href="kingsford-magazine/" class="btn-ghost text-sm">
+              <a href="kingsford-magazine/" class="btn-ghost">
                 View project
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
@@ -232,31 +129,6 @@
             </div>
           </div>
         </div>
-        <!-- <div class="scroll-fade work-card overflow-hidden" data-category="project">
-          <div class="w-full h-44 bg-slate-100 relative overflow-hidden flex items-center justify-center">
-            <img src="../images/p63.jpg" alt="M-Hike thumbnail" class="w-full h-full object-cover"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <div
-              class="absolute inset-0 hidden items-center justify-center bg-gradient-to-br from-indigo-50 to-violet-50">
-              <svg class="w-10 h-10 text-indigo-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-              </svg>
-            </div>
-          </div>
-          <div class="p-6">
-            <div class="flex items-start justify-between gap-3 mb-3">
-              <span class="chip bg-indigo-50 text-indigo-700 border border-indigo-100">Project</span>
-              <span class="text-xs text-slate-400 mt-0.5">2025 · University of Greenwich</span>
-            </div>
-            <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">M-Hike</h3>
-            <p class="text-sm text-slate-500 mb-4 leading-relaxed">Mobile application for hikers, available in native
-              Android (Kotlin) and cross-platform (React Native).</p>
-            <div class="pt-4 border-t border-slate-100">
-              <span class="text-xs text-slate-400 italic">Coming soon</span>
-            </div>
-          </div>
-        </div> -->
 
       </div>
 
